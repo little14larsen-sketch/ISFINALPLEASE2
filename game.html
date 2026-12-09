@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Play a game of Hangman on Isaac Larsen's portfolio website.">
+    <title>Hangman | Isaac Larsen</title>
+    <link rel="stylesheet" href="css/game.css">
+    <script src="js/game.js" defer></script>
+</head>
+<body>
+    <div class="game-page">
+        <header class="game-header">
+            <a class="back-link" href="index.html">&larr; Back to my portfolio</a>
+            <p class="eyebrow">A classic word game</p>
+            <h1>Hangman</h1>
+            <p class="game-intro">Guess the hidden word one letter at a time. You get six wrong guesses.</p>
+        </header>
+
+        <main class="hangman-card">
+            <section class="hangman-drawing" aria-label="Hangman drawing">
+                <svg class="hangman-svg" viewBox="0 0 240 260" aria-hidden="true">
+                    <g class="gallows">
+                        <path d="M35 235h150M70 235V25h105v25M70 65l35-40" />
+                        <path d="M175 50v25" />
+                    </g>
+                    <circle class="figure-part" data-miss="1" cx="175" cy="92" r="17" />
+                    <path class="figure-part" data-miss="2" d="M175 109v54" />
+                    <path class="figure-part" data-miss="3" d="m175 121-30 25" />
+                    <path class="figure-part" data-miss="4" d="m175 121 30 25" />
+                    <path class="figure-part" data-miss="5" d="m175 163-27 38" />
+                    <path class="figure-part" data-miss="6" d="m175 163 27 38" />
+                </svg>
+                <div id="word-display" class="word-display" role="group" aria-label="Word to guess"></div>
+            </section>
+
+            <section class="game-controls" aria-label="Game controls">
+                <p id="game-status" class="game-status" aria-live="polite">Choose a letter to begin.</p>
+                <p class="guess-counter">Wrong guesses: <strong><span id="wrong-count">0</span> / 6</strong></p>
+                <p class="used-letters">Missed letters: <span id="wrong-letters">None</span></p>
+                <div id="keyboard" class="letter-keyboard" role="group" aria-label="Choose a letter"></div>
+                <button id="new-game" class="new-game-button" type="button">New game</button>
+                <p class="keyboard-hint">You can also use your keyboard to guess letters.</p>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
