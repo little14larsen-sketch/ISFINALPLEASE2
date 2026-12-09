@@ -1,0 +1,275 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    min-height: 100%;
+    margin: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    color: #20252a;
+    background: #f6f7f8;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.portfolio-nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.portfolio-nav .container {
+    display: flex;
+    width: min(calc(100% - 2rem), 1140px);
+    min-height: 64px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin: 0 auto;
+}
+
+.portfolio-nav .navbar-brand {
+    flex-shrink: 0;
+    color: #1d809f;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.portfolio-nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 1.25rem;
+}
+
+.portfolio-nav-links a {
+    color: #343a40;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.portfolio-nav-links a:hover,
+.portfolio-nav-links a:focus,
+.portfolio-nav-links a[aria-current="page"] {
+    color: #1d809f;
+}
+
+.roommates-page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.roommates-hero {
+    position: relative;
+    height: min(48vw, 500px);
+    min-height: 280px;
+    overflow: hidden;
+    background: #20252a;
+}
+
+.roommates-hero::after {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.62), transparent 70%);
+    content: "";
+}
+
+.roommates-hero > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 45%;
+}
+
+.roommates-hero-title {
+    position: absolute;
+    z-index: 1;
+    right: max(6vw, calc((100vw - 1100px) / 2));
+    bottom: 2.5rem;
+    left: max(6vw, calc((100vw - 1100px) / 2));
+    color: #fff;
+}
+
+.roommates-hero-title p {
+    margin: 0 0 0.4rem;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+
+.roommates-hero-title h1 {
+    margin: 0;
+    font-size: clamp(2.5rem, 7vw, 5rem);
+    line-height: 1;
+}
+
+.roommates-story {
+    width: min(calc(100% - 3rem), 850px);
+    margin: 0 auto;
+    padding: 3.5rem 0 4rem;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 2rem;
+    color: #1d809f;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.back-link:hover,
+.back-link:focus {
+    text-decoration: underline;
+}
+
+.roommates-story h2 {
+    margin: 0 0 1rem;
+    font-size: clamp(1.75rem, 4vw, 2.5rem);
+}
+
+.roommates-story p {
+    max-width: 65ch;
+    margin: 0;
+    color: #505a62;
+    font-size: 1.15rem;
+    line-height: 1.7;
+}
+
+.roommate-page-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.75rem;
+}
+
+.roommate-page-nav a {
+    display: inline-block;
+    padding: 0.65rem 1rem;
+    border-radius: 999px;
+    color: #155d74;
+    background: #e5f2f5;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.roommate-page-nav a:hover,
+.roommate-page-nav a:focus {
+    background: #d2e9ef;
+    text-decoration: underline;
+}
+
+.roommate-list-section {
+    margin-top: 2.5rem;
+    padding: 2rem;
+    border-radius: 12px;
+    background-color: #fff4c2;
+}
+
+.roommate-list-section h2 {
+    margin-top: 0;
+}
+
+.roommate-video-section {
+    margin-top: 2.5rem;
+}
+
+.roommate-video-section h3 {
+    margin: 0 0 1rem;
+    font-size: 1.5rem;
+}
+
+.roommate-video {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #20252a;
+}
+
+.roommate-video iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.roommate-tableau-section {
+    position: relative;
+    left: 50%;
+    width: min(calc(100vw - 3rem), 1500px);
+    margin-top: 3rem;
+    transform: translateX(-50%);
+}
+
+.roommate-tableau-section h2 {
+    margin: 0 0 1rem;
+}
+
+.roommate-tableau-embed {
+    width: 100%;
+    height: min(90vh, 1100px);
+    min-height: 700px;
+    overflow: hidden;
+    background: #fff;
+}
+
+.roommate-tableau-embed iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.tableau-link {
+    margin-top: 0.75rem !important;
+    font-size: 1rem !important;
+}
+
+.dorm-banner {
+    display: block;
+    width: 100%;
+    height: clamp(180px, 28vw, 320px);
+    margin-top: auto;
+    object-fit: cover;
+    object-position: center;
+}
+
+@media (max-width: 600px) {
+    .portfolio-nav .container {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 0.25rem;
+        padding-top: 0.5rem;
+        padding-bottom: 0.75rem;
+    }
+
+    .portfolio-nav-links {
+        justify-content: flex-start;
+        gap: 0.5rem 1rem;
+    }
+
+    .roommates-hero {
+        height: 55vh;
+        max-height: 420px;
+    }
+
+    .roommates-story {
+        padding-top: 2.5rem;
+        padding-bottom: 2.5rem;
+    }
+
+    .roommate-tableau-embed {
+        height: 75vh;
+        min-height: 560px;
+    }
+}
